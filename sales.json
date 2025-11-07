@@ -1,0 +1,10 @@
+{
+  "sales": [
+    {"product": "Non", "price": 3000, "quantity": 10, "date": "2025-11-01"},
+    {"product": "Sut", "price": 8000, "quantity": 5, "date": "2025-11-01"},
+    {"product": "Non", "price": 3000, "quantity": 7, "date": "2025-11-02"},
+    {"product": "Suv", "price": 2000, "quantity": 12, "date": "2025-11-02"},
+    {"product": "Sut", "price": 8000, "quantity": 3, "date": "2025-11-03"}
+  ]
+}
+
